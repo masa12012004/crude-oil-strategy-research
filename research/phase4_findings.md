@@ -1,5 +1,3 @@
-> Archived author research note. Figures and conclusions have not been independently reproduced for publication. Referenced local outputs are not bundled.
-
 # Phase 4 — volatility and direction of each OMC/upstream name vs crude
 
 Run date: 2026-11-09. Script: `src/phase4_direction.py` (run on both feeds).
@@ -153,6 +151,6 @@ consistent with Phase 3's structure B being an upstream trade.
 
 ## Reproduce
 
-    V=D:/quant/venv/Scripts/python.exe
+    V=python
     $V -I src/phase4_direction.py yf
     $V -I src/phase4_direction.py mt5

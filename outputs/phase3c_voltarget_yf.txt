@@ -1,0 +1,32 @@
+============================================================================================
+PHASE 3c -- VOL-TARGETED STRUCTURE B (walk-forward)
+target vol 15%   vol window 60d   leverage cap 1.0 (de-risk only)
+window 2015-01-01 .. 2026-11-05   2925 days
+============================================================================================
+
+                                     net%/yr    vol%  Sharpe    maxDD%   Calmar
+   B raw (Phase 3)                     13.12   21.51    0.61    -42.14     0.31 
+   B vol-targeted (Phase 3c)            7.44   11.45    0.65    -24.79     0.30 
+   buy & hold upstream                  8.72   30.47    0.29   -116.01     0.08 
+   buy & hold Nifty                     9.41   16.25    0.58    -48.52     0.19 
+
+   average scaler applied: 0.58 (1.00 = no de-risking); scaler capped on 2% of days
+   turnover: raw 19.7x/yr -> vol-targeted 12.8x/yr   cost 1.97% -> 1.28%
+
+   calendar years (8/12 positive):
+   2015:-5.8 2016:+18.6 2017:+11.8 2018:-17.9 2019:+11.4 2020:+6.4 2021:+20.9 2022:-5.4 2023:+23.7 2024:+15.9 2025:-5.0 2026:+11.9
+
+============================================================================================
+VERDICT -- the full check set, re-run on the vol-targeted version
+
+   [PASS] walk-forward net > 0
+   [PASS] walk-forward Sharpe > 0.5
+   [PASS] walk-forward t > 2.0
+   [FAIL] maxDD shallower than annual net
+   [PASS] positive in >=60% of years
+   [PASS] Sharpe beats buy&hold Nifty
+
+   5/6 checks passed.   (Nifty Sharpe over this window: 0.58)
+
+   -> MARGINAL but real. Paper trade; size small if at all.
+============================================================================================

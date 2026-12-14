@@ -1,0 +1,47 @@
+==========================================================================================
+PHASE 3b -- IS STRUCTURE B A SIGNAL OR JUST UPSTREAM BETA?
+window 2015-01-01 .. 2026-11-05   2925 days   source yf
+==========================================================================================
+
+1. HEAD TO HEAD
+
+                                       net%/yr     vol%  Sharpe    maxDD%
+   structure B (walk-forward)            13.12    21.51    0.61    -42.14   time in mkt 63%, avg exposure 0.53
+   buy & hold upstream (ONGC+OIL)         8.72    30.47    0.29   -116.01   always on, exposure 1.00
+   buy & hold Nifty                       9.41    16.25    0.58    -48.52 
+   B, exposure-scaled to buy&hold        24.93    40.86    0.61    -80.07   B's return per unit of exposure
+
+------------------------------------------------------------------------------------------
+2. ALPHA vs UPSTREAM BETA  (OLS: B_net ~ alpha + beta * upstream)
+
+   beta to upstream         0.526
+   alpha                     8.54 %/yr
+   alpha t-stat              2.03
+
+   Beta near B's average exposure with alpha ~0 means the signal is
+   doing nothing but choosing when to be long. Alpha is the only part
+   that is actually the crude signal's contribution.
+
+------------------------------------------------------------------------------------------
+3. RANDOM-TIMING CONTROL  (2000 draws)
+   Shuffle B's position series in blocks, keeping its exact exposure
+   profile, and re-run against the same upstream returns. If B's actual
+   return sits mid-distribution, the timing added nothing.
+
+   random-timing mean +1.85%/yr, 5th pct -5.37, 95th pct +9.04
+   structure B actual +13.12%/yr  ->  99.4th percentile
+   empirical p-value (one-sided) = 0.006
+
+==========================================================================================
+VERDICT
+
+   [PASS] B beats buy&hold upstream on return
+   [PASS] B beats buy&hold upstream on Sharpe
+   [PASS] alpha vs upstream beta > 0
+   [PASS] alpha t-stat > 2
+   [PASS] beats random timing at p<0.05
+
+   5/5 checks passed.
+
+   -> The crude signal adds genuine value beyond holding upstream.
+==========================================================================================

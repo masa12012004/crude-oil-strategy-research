@@ -1,5 +1,3 @@
-> Archived author research note. Figures and conclusions have not been independently reproduced for publication. Referenced local outputs are not bundled.
-
 # Phase 2 — findings and verdict
 
 Run date: 2026-11-08. Scripts: `src/strategy.py`, `src/phase2_backtest.py`,
@@ -159,7 +157,7 @@ have (GRM, Brent–Dubai spread).
 
 ## Reproduce
 
-    V=D:/quant/venv/Scripts/python.exe
+    V=python
     $V -I src/phase2_backtest.py  yf intraday
     $V -I src/phase2_backtest.py  yf overnight
     $V -I src/phase2b_lookback.py yf  overnight

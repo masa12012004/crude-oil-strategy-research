@@ -1,5 +1,3 @@
-> Archived author research note. Figures and conclusions have not been independently reproduced for publication. Referenced local outputs are not bundled.
-
 # Phase 1c + 3 — findings and final verdict
 
 Run date: 2026-11-09. Scripts: `src/fetch_products.py`, `src/phase1c_crack.py`,
@@ -151,7 +149,7 @@ economic chain.
 
 ## Reproduce
 
-    V=D:/quant/venv/Scripts/python.exe
+    V=python
     $V -I src/fetch_products.py
     $V -I src/build_panel.py yf
     $V -I src/phase1c_crack.py yf

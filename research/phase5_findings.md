@@ -1,5 +1,3 @@
-> Archived author research note. Figures and conclusions have not been independently reproduced for publication. Referenced local outputs are not bundled.
-
 # Phase 5 — rebuild on Phase 4's execution finding, with a 6-level crude regime
 
 Run date: 2026-11-09. Script: `src/phase5_rebuild.py`.
@@ -168,5 +166,5 @@ the headline**, as the more conservative of the two.
 
 ## Reproduce
 
-    V=D:/quant/venv/Scripts/python.exe
+    V=python
     $V -I src/phase5_rebuild.py yf

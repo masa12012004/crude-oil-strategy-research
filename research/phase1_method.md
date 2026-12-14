@@ -1,5 +1,3 @@
-> Archived author research note. Figures and conclusions have not been independently reproduced for publication. Referenced local outputs are not bundled.
-
 # Phase 1 — method and gate
 
 Phase 1 is **measurement only**. No positions, no parameter search, no PnL. The

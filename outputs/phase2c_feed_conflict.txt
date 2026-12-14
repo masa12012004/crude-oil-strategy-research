@@ -1,0 +1,26 @@
+========================================================================================
+PHASE 2c -- FEED CONFLICT: same parameters, same window, both feeds
+common window 2022-01-01 .. 2026-11-06  (limited by MT5 history)
+========================================================================================
+
+parameters selected on the 'yf' feed: lookback=40d threshold=0.75 hold=1d
+   feed      net%  gross%  cost%   vol%  Sharpe  maxDD%   hit%   turn      t
+   yf        5.98    9.65   3.66  12.43    0.48  -16.06   52.0   36.6   1.05
+   mt5       5.36    9.24   3.87  12.53    0.43  -18.86   51.9   38.7   0.93
+
+parameters selected on the 'mt5' feed: lookback=3d threshold=0.5 hold=1d
+   feed      net%  gross%  cost%   vol%  Sharpe  maxDD%   hit%   turn      t
+   yf       15.99   27.26  11.26  12.97    1.23  -12.31   53.3  112.6   2.69
+   mt5      23.28   34.33  11.05  13.40    1.74  -15.88   55.2  110.5   3.78
+
+----------------------------------------------------------------------------------------
+POSITION AGREEMENT between feeds (mt5 params, common window)
+   identical position on 86.5% of days;  position correlation 0.881
+
+----------------------------------------------------------------------------------------
+ALSO: yfinance feed, FULL history, at the mt5-selected parameters
+   (does the mt5 parameter choice work over 2010-2026 at all?)
+   2010-2026: net 1.56%/yr  Sharpe 0.12  maxDD -77.0%  t=0.48
+   positive years 10/17
+   2010:+3.4  2011:-7.0  2012:-8.9  2013:-28.7  2014:+2.0  2015:+13.6  2016:-16.9  2017:+10.1  2018:-3.5  2019:-9.5  2020:+3.7  2021:-14.3  2022:+29.4  2023:+6.5  2024:+14.7  2025:+20.8  2026:+10.4
+========================================================================================

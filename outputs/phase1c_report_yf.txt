@@ -1,0 +1,135 @@
+==============================================================================================
+PHASE 1c -- REFINING MARGIN (3-2-1 CRACK) -> INDIAN OIL EQUITIES
+source yf   sample 2010-01-04 .. 2026-11-06
+hypothesis: crack up -> OMC margins up -> OMCs outperform (POSITIVE beta)
+t-stats are corrected for overlapping windows (n_eff = n / horizon)
+==============================================================================================
+
+signal: crack 1d change
+   target           IC@1d       IC@5d      IC@21d      IC@63d        t@1     t@5    t@21    t@63
+   IOC            -0.0073      0.0229      0.0015     -0.0125      -0.47    0.66    0.02   -0.10
+   HINDPETRO      -0.0027      0.0069      0.0004     -0.0089      -0.17    0.20    0.01   -0.07
+   BPCL           -0.0068      0.0206     -0.0074     -0.0092      -0.44    0.59   -0.10   -0.07
+   OMC            -0.0075      0.0192     -0.0015     -0.0110      -0.48    0.55   -0.02   -0.09
+   ONGC            0.0227      0.0499      0.0213     -0.0080       1.46    1.44    0.30   -0.06
+   OIL             0.0325      0.0426      0.0230      0.0121       2.09    1.23    0.32    0.10
+   UP              0.0357      0.0502      0.0234      0.0036       2.30    1.45    0.33    0.03
+   SPREAD          0.0282      0.0209      0.0180      0.0214       1.82    0.60    0.25    0.17
+
+signal: crack 5d change
+   target           IC@1d       IC@5d      IC@21d      IC@63d        t@1     t@5    t@21    t@63
+   IOC             0.0222      0.0074     -0.0011     -0.0079       1.43    0.21   -0.01   -0.06
+   HINDPETRO       0.0147     -0.0046     -0.0056     -0.0040       0.94   -0.13   -0.08   -0.03
+   BPCL            0.0315      0.0203     -0.0091     -0.0183       2.03    0.58   -0.13   -0.14
+   OMC             0.0264      0.0095     -0.0059     -0.0101       1.70    0.27   -0.08   -0.08
+   ONGC            0.0324      0.0338      0.0044     -0.0272       2.08    0.97    0.06   -0.22
+   OIL             0.0222      0.0123      0.0236      0.0095       1.43    0.35    0.33    0.08
+   UP              0.0311      0.0227      0.0149     -0.0067       2.00    0.65    0.21   -0.05
+   SPREAD          0.0043      0.0121      0.0045      0.0154       0.28    0.35    0.06    0.12
+
+signal: crack 21d change
+   target           IC@1d       IC@5d      IC@21d      IC@63d        t@1     t@5    t@21    t@63
+   IOC            -0.0122     -0.0179      0.0022     -0.0237      -0.78   -0.51    0.03   -0.19
+   HINDPETRO       0.0013     -0.0303     -0.0231     -0.0125       0.08   -0.87   -0.32   -0.10
+   BPCL           -0.0089     -0.0248     -0.0492     -0.0460      -0.57   -0.71   -0.68   -0.36
+   OMC            -0.0070     -0.0250     -0.0261     -0.0278      -0.45   -0.72   -0.36   -0.22
+   ONGC            0.0141     -0.0040     -0.0517     -0.0861       0.91   -0.11   -0.72   -0.68
+   OIL             0.0087      0.0156      0.0009     -0.0103       0.56    0.45    0.01   -0.08
+   UP              0.0112      0.0037     -0.0260     -0.0489       0.72    0.11   -0.36   -0.39
+   SPREAD          0.0225      0.0164     -0.0008      0.0049       1.44    0.47   -0.01    0.04
+
+signal: crack LEVEL z (252d)
+   target           IC@1d       IC@5d      IC@21d      IC@63d        t@1     t@5    t@21    t@63
+   IOC            -0.0007     -0.0101     -0.0169     -0.0231      -0.04   -0.29   -0.23   -0.18
+   HINDPETRO       0.0083     -0.0056     -0.0251     -0.0473       0.53   -0.16   -0.34   -0.37
+   BPCL            0.0088     -0.0060     -0.0408     -0.0808       0.56   -0.17   -0.56   -0.63
+   OMC             0.0076     -0.0046     -0.0317     -0.0575       0.48   -0.13   -0.44   -0.45
+   ONGC           -0.0017     -0.0238     -0.0613     -0.0755      -0.11   -0.68   -0.84   -0.59
+   OIL             0.0166      0.0191      0.0288      0.0441       1.05    0.54    0.40    0.34
+   UP              0.0094     -0.0035     -0.0170     -0.0132       0.60   -0.10   -0.23   -0.10
+   SPREAD         -0.0010      0.0032      0.0260      0.0616      -0.06    0.09    0.36    0.48
+
+signal: brent 1d return (Phase 1 baseline)
+   target           IC@1d       IC@5d      IC@21d      IC@63d        t@1     t@5    t@21    t@63
+   IOC            -0.0107      0.0176      0.0130      0.0047      -0.69    0.51    0.18    0.04
+   HINDPETRO      -0.0466     -0.0194     -0.0102     -0.0182      -3.01   -0.56   -0.14   -0.14
+   BPCL           -0.0096      0.0100     -0.0098     -0.0146      -0.62    0.29   -0.14   -0.12
+   OMC            -0.0254      0.0025     -0.0027     -0.0104      -1.64    0.07   -0.04   -0.08
+   ONGC            0.0548      0.0295      0.0161     -0.0034       3.54    0.85    0.23   -0.03
+   OIL             0.0522      0.0462      0.0281      0.0095       3.37    1.33    0.39    0.08
+   UP              0.0696      0.0433      0.0235      0.0049       4.50    1.25    0.33    0.04
+   SPREAD          0.1011      0.0484      0.0284      0.0139       6.55    1.40    0.40    0.11
+
+----------------------------------------------------------------------------------------------
+2. REGIME STABILITY of the strongest |t| cell per signal
+   (a signal that only works in one regime is not a signal)
+
+   crack 1d change: best = UP @ 1d  (IC +0.0357, t +2.30)
+     pre_dereg      IC +0.0583   (n=1183)
+     post_dereg     IC +0.0235   (n=1319)
+     covid          IC +0.0597   (n=448)
+     war_discount   IC -0.0453   (n=493)
+     recent         IC +0.0532   (n=705)
+     sign agreement 4/5
+
+   crack 5d change: best = ONGC @ 1d  (IC +0.0324, t +2.08)
+     pre_dereg      IC +0.0149   (n=1179)
+     post_dereg     IC +0.0233   (n=1319)
+     covid          IC +0.0032   (n=444)
+     war_discount   IC +0.0134   (n=493)
+     recent         IC +0.0999   (n=705)
+     sign agreement 5/5
+
+   crack 21d change: best = SPREAD @ 1d  (IC +0.0225, t +1.44)
+     pre_dereg      IC +0.0312   (n=1163)
+     post_dereg     IC -0.0039   (n=1319)
+     covid          IC -0.0482   (n=441)
+     war_discount   IC +0.0460   (n=493)
+     recent         IC +0.0665   (n=705)
+     sign agreement 3/5
+
+   crack LEVEL z (252d): best = OIL @ 1d  (IC +0.0166, t +1.05)
+     pre_dereg      IC +0.0220   (n=1065)
+     post_dereg     IC +0.0175   (n=1319)
+     covid          IC +0.0229   (n=449)
+     war_discount   IC -0.0356   (n=493)
+     recent         IC +0.0240   (n=705)
+     sign agreement 4/5
+
+   brent 1d return (Phase 1 baseline): best = SPREAD @ 1d  (IC +0.1011, t +6.55)
+     pre_dereg      IC +0.0927   (n=1183)
+     post_dereg     IC +0.0970   (n=1319)
+     covid          IC -0.0290   (n=457)
+     war_discount   IC +0.1388   (n=493)
+     recent         IC +0.1768   (n=705)
+     sign agreement 4/5
+
+----------------------------------------------------------------------------------------------
+3. IS THE MARGIN SIGNAL NEW INFORMATION, OR REPACKAGED CRUDE?
+   If crack signals correlate highly with crude returns, Phase 1c is
+   just Phase 1 again and should be expected to fail the same way.
+
+                   crack321_chg  crack321_chg5  crack321_chg21  crack321_z  brent_ret  wti_ret
+   crack321_chg           1.000          0.417           0.206       0.143      0.166    0.009
+   crack321_chg5          0.417          1.000           0.457       0.299      0.122    0.055
+   crack321_chg21         0.206          0.457           1.000       0.531      0.084    0.057
+   crack321_z             0.143          0.299           0.531       1.000      0.062    0.040
+   brent_ret              0.166          0.122           0.084       0.062      1.000    0.905
+   wti_ret                0.009          0.055           0.057       0.040      0.905    1.000
+
+==============================================================================================
+4. READ-OUT
+
+   strongest cells overall (overlap-corrected |t|):
+     SPREAD   brent 1d return (Phase 1 baseline)   @  1d  IC +0.1011  t +6.55
+     UP       brent 1d return (Phase 1 baseline)   @  1d  IC +0.0696  t +4.50
+     ONGC     brent 1d return (Phase 1 baseline)   @  1d  IC +0.0548  t +3.54
+     OIL      brent 1d return (Phase 1 baseline)   @  1d  IC +0.0522  t +3.37
+     HINDPETRO brent 1d return (Phase 1 baseline)   @  1d  IC -0.0466  t -3.01
+     UP       crack 1d change                      @  1d  IC +0.0357  t +2.30
+     OIL      crack 1d change                      @  1d  IC +0.0325  t +2.09
+     ONGC     crack 5d change                      @  1d  IC +0.0324  t +2.08
+
+   A cell needs |t| > 2 AFTER overlap correction, plus regime sign
+   agreement, before Phase 3 walk-forward is worth running on it.
+==============================================================================================

@@ -1,5 +1,3 @@
-> Archived author research note. Figures and conclusions have not been independently reproduced for publication. Referenced local outputs are not bundled.
-
 # Phase 1 — findings and gate decision
 
 Run date: 2026-11-08. Sample: 2010-01-04 → 2026-11-06, 4,159 NSE trading days.
